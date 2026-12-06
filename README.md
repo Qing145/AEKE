@@ -33,7 +33,11 @@ Python 3.6+ and PyTorch 2.0+ are required.
 
 ```bash
 # Train
-python main.py --data data/FB15K-237 --output runs/fb237 --dim 100 --batch-size 256
+python -m src.train \
+    --data data/FB15K-237 \
+    --output runs/fb237 \
+    --dim 128 \
+    --batch-size 512
 
 # Evaluate filtered link prediction
 python -m src.evaluate --data data/FB15K-237 --checkpoint runs/fb237/best.pt --split test
