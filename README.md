@@ -3,12 +3,14 @@
 # Project structure
 
 ```text
-AEKE_reproduction/
-├── data/                       
+AEKE/
+├── data/
+│   ├── download_datasets.py
+│   ├── check_dataset.py                   
 │   ├── FB15K-237/
 │   ├── DB15K/
 │   └── YAGO15K/
-├── aeke/
+├── src/
 │   ├── data.py                
 │   ├── batching.py             
 │   ├── model.py                
