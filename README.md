@@ -1,5 +1,3 @@
-# Integrating Entity Attributes for Error-Aware Knowledge Graph Embedding
-
 # Project structure
 
 ```text
